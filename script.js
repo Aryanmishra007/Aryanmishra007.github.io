@@ -182,3 +182,16 @@ contactForm.addEventListener("submit", (e) => {
   formStatus.textContent = `Thanks, ${name}! Message validated — connect Formspree or your backend endpoint to receive submissions.`;
   contactForm.reset();
 });
+
+// Subtle 3D tilt on project cards and hero snapshot
+document.querySelectorAll(".tilt-card, .hero-card").forEach((card) => {
+  card.addEventListener("pointermove", (e) => {
+    const rect = card.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    card.style.transform = `perspective(950px) rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) translateY(-4px)`;
+  });
+  card.addEventListener("pointerleave", () => {
+    card.style.transform = "";
+  });
+});
