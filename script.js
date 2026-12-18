@@ -117,14 +117,6 @@ const caseStudies = {
     solution: "Generated 265+ static movie, character, guide, and quiz pages from a single typed data model (core.ts), paired with Zod-validated localStorage multi-tab sync, a custom daily-minute watch planner, and CSV/JSON/PNG exports.",
     impact: "Zero-backend static performance on Netlify (nexusverse-cinema.netlify.app) with instant search and persistent user progress."
   },
-  facerec: {
-    tag: "AI & Computer Vision",
-    title: "AI-Based Real-Time Face Recognition System",
-    summary: "Real-time face detection and identity matching pipeline built with Python, TensorFlow, OpenCV, NumPy, YOLO, and SSD.",
-    challenge: "Live video streams suffer from frame-rate drops and false positives under varying lighting and angles.",
-    solution: "Combined YOLO and SSD detection models with image normalization, augmentation, and NumPy embedding matching across 100+ stored profiles.",
-    impact: "Achieved 85%+ recognition accuracy while reducing detection latency by 40% and false positives by 30%."
-  },
   cpuvis: {
     tag: "Systems & Algorithms",
     title: "CPU Scheduling Visualizer",
