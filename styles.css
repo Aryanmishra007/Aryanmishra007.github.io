@@ -700,16 +700,21 @@ a {
 }
 
 .social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   padding: 0.55rem 1rem;
   border-radius: 8px;
   background: var(--surface);
   border: 1px solid var(--border);
   font-size: 0.9rem;
   font-weight: 500;
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .social-links a:hover {
   border-color: var(--accent-2);
+  transform: translateY(-2px);
 }
 
 .contact-form {
