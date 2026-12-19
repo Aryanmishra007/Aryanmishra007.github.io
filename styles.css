@@ -359,6 +359,34 @@ a {
   color: var(--text-muted);
 }
 
+.profile-snapshot {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.25rem 0;
+}
+
+.profile-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid var(--accent, #22d3ee);
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.profile-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
 .code-preview {
   padding: 1.25rem;
   font-family: "JetBrains Mono", monospace;
